@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AAZT Dammam - Complete Price List 2026 | قائمة أسعار أزت الدمام</title>
+<style>
+  :root {
+    --navy: #003366;
+    --navy-dark: #002244;
+    --gold: #FFC800;
+    --amber: #E59400;
+    --green: #1E8E3E;
+    --wa: #25D366;
+    --bg: #F1F4F8;
+    --card: #FFFFFF;
+    --text: #1A2330;
+    --muted: #5A6675;
+    --border: #DCE3EC;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Tahoma, Arial, sans-serif;
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    padding-bottom: 90px;
+  }
+
+  /* Brand Header (scrolls naturally so mobile screen stays roomy) */
+  .header {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
+    color: #fff;
+    padding: 18px 16px 14px;
+    text-align: center;
+  }
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto 6px;
+  }
+  .badge-city {
+    background: rgba(255,255,255,0.14);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .lang-btn {
+    background: var(--gold);
+    color: var(--navy-dark);
+    border: none;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  .header h1 {
+    color: var(--gold);
+    margin: 2px 0;
+    font-size: 36px;
+    letter-spacing: 1.5px;
+  }
+  .company-en { font-weight: 700; font-size: 14px; margin: 2px 0; }
+  .company-ar { font-size: 14px; opacity: 0.92; margin: 2px 0 8px; }
+  .brands-line {
+    display: inline-block;
+    background: rgba(255, 200, 0, 0.16);
+    border: 1px solid rgba(255, 200, 0, 0.45);
+    color: var(--gold);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 13px;
+  }
+  .contact-links a {
+    color: #fff;
+    text-decoration: none;
+    background: rgba(255,255,255,0.12);
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+  }
+  .contact-links a:hover { background: rgba(255,255,255,0.22); }
+
+  /* Sticky Search + Category Bar */
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    padding: 10px 12px;
+  }
+  .toolbar-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .search-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 9px;
+  }
+  .search-wrap input {
+    width: 100%;
+    padding: 10px 38px 10px 14px;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    background: #F9FBFD;
+  }
+  [dir="rtl"] .search-wrap input { padding: 10px 14px 10px 38px; }
+  .search-wrap input:focus { border-color: var(--navy); background: #fff; }
+  .clear-search {
+    position: absolute;
+    right: 10px;
+    background: #DDE4EE;
+    border: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-weight: bold;
+    color: #333;
+    display: none;
+  }
+  [dir="rtl"] .clear-search { right: auto; left: 10px; }
+
+  .tabs {
+    display: flex;
+    gap: 7px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab {
+    flex: 0 0 auto;
+    border: 1px solid var(--border);
+    background: #F4F7FA;
+    color: var(--navy);
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .tab.active {
+    background: var(--navy);
+    color: var(--gold);
+    border-color: var(--navy);
+  }
+
+  /* Main Container */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px 12px;
+  }
+  .results-bar {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 6px 2px 10px;
+    font-weight: 600;
+  }
+  .section-title {
+    background: var(--navy);
+    color: #fff;
+    padding: 11px 14px;
+    margin: 18px 0 10px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .section-title span.sec-sub {
+    color: var(--gold);
+    font-size: 13px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 12px;
+  }
+
+  /* Product Card */
+  .card {
+    background: var(--card);
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .prod-en { font-weight: 700; font-size: 15px; line-height: 1.35; color: var(--text); }
+  .prod-ar { font-size: 13.5px; color: var(--muted); margin-top: 3px; line-height: 1.4; }
+  [dir="rtl"] .prod-en { font-size: 14px; color: var(--muted); font-weight: 600; margin-top: 3px; }
+  [dir="rtl"] .prod-ar { font-size: 15.5px; color: var(--text); font-weight: 700; margin-top: 0; }
+
+  .price {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: #EAF7EE;
+    color: var(--green);
+    font-weight: 700;
+    font-size: 14px;
+  }
+  .price.request {
+    background: #FFF6E5;
+    color: #B26A00;
+  }
+
+  .qty-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0 10px;
+  }
+  .qty-row button {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: #F4F6F9;
+    cursor: pointer;
+    color: var(--navy);
+  }
+  .qty-row button:active { background: #E2E8F0; }
+  .qty-val {
+    min-width: 28px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 15px;
+  }
+  .qty-unit { font-size: 13px; color: var(--muted); }
+
+  .actions {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 10px 12px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13.5px;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+  }
+  .btn-cart { background: var(--navy); }
+  .btn-cart.added { background: #146C2E; }
+  .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+  .btn-check { background: var(--amber); }
+  .btn-order { background: var(--wa); color: #fff; }
+
+  .empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    background: #fff;
+    border-radius: 12px;
+    border: 1px dashed var(--border);
+    color: var(--muted);
+  }
+
+  /* Floating Cart Bar */
+  .cart-bar {
+    position: fixed;
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    max-width: 640px;
+    margin: 0 auto;
+    background: var(--navy-dark);
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.28);
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    z-index: 30;
+    border: 1px solid rgba(255, 200, 0, 0.45);
+  }
+  .cart-bar.visible { display: flex; }
+  .cart-summary { font-size: 14px; font-weight: 700; }
+  .cart-summary small { display: block; color: var(--gold); font-weight: 600; font-size: 12px; }
+  .cart-open-btn {
+    background: var(--wa);
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  /* Cart Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    z-index: 50;
+    display: none;
+    align-items: flex-end;
+    justify-content: center;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    background: #fff;
+    width: 100%;
+    max-width: 600px;
+    max-height: 88vh;
+    border-radius: 18px 18px 0 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  @media (min-width: 640px) {
+    .modal-backdrop { align-items: center; }
+    .modal { border-radius: 16px; }
+  }
+  .modal-header {
+    background: var(--navy);
+    color: #fff;
+    padding: 14px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .modal-header h3 { margin: 0; font-size: 17px; }
+  .close-modal {
+    background: rgba(255,255,255,0.18);
+    color: #fff;
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+  }
+  .modal-body {
+    padding: 14px 16px;
+    overflow-y: auto;
+    flex: 1;
+  }
+  .cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .cart-item-info { flex: 1; }
+  .cart-item-title { font-weight: 700; font-size: 14px; }
+  .cart-item-price { font-size: 12.5px; color: var(--green); font-weight: 600; }
+  .cart-item-ctrl { display: flex; align-items: center; gap: 6px; }
+  .cart-item-ctrl button {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: #F4F6F9;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .cart-remove { background: #FEECEC !important; color: #C62828; border-color: #F5C6C6 !important; }
+
+  .customer-fields {
+    margin-top: 14px;
+    display: grid;
+    gap: 8px;
+  }
+  .customer-fields label { font-size: 12.5px; font-weight: 700; color: var(--muted); }
+  .customer-fields input, .customer-fields select {
+    width: 100%;
+    padding: 9px 11px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 14px;
+  }
+
+  .modal-footer {
+    padding: 12px 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    gap: 8px;
+    background: #FAFBFD;
+  }
+  .btn-clear {
+    background: #EEE;
+    color: #333;
+    flex: 0 0 auto;
+    width: auto;
+    padding: 12px 14px;
+  }
+  .btn-send-wa {
+    background: var(--wa);
+    flex: 1;
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 24px 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-top">
+    <span class="badge-city" id="hdrCity">Dammam, KSA | الدمام</span>
+    <button class="lang-btn" id="langToggle" onclick="toggleLang()">عربي</button>
+  </div>
+  <h1>AAZT</h1>
+  <div class="company-en">ATTAS AHMED HUSSAIN AL ZAHER TRADING EST.</div>
+  <div class="company-ar">مؤسسة عطاس أحمد حسين الزاهر للتجارة</div>
+  <div class="brands-line" id="hdrBrands">COMPLETE PRICE LIST 2026 • GROZ | FMI | ENERPAC</div>
+  <div class="contact-links">
+    <a href="https://wa.me/966544683932" target="_blank">WhatsApp: +966 54 468 3932</a>
+    <a href="https://wa.me/966569527207" target="_blank">WhatsApp: +966 56 952 7207</a>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="toolbar-inner">
+    <div class="search-wrap">
+      <input type="text" id="searchInput" placeholder="Search tool, brand, or size (e.g. GROZ, Caliper, Pump)...">
+      <button class="clear-search" id="clearSearch" onclick="clearSearch()">×</button>
+    </div>
+    <div class="tabs" id="categoryTabs"></div>
+  </div>
+</div>
+
+<main class="container">
+  <div class="results-bar" id="resultsBar"></div>
+  <div id="catalogRoot"></div>
+</main>
+
+<div class="footer" id="footerNote">
+  AAZT Dammam — Tap "Add to Cart" to send multiple items in one WhatsApp message, or check stock directly.
+</div>
+
+<!-- Floating Multi-Item Cart Bar -->
+<div class="cart-bar" id="cartBar">
+  <div class="cart-summary" id="cartSummary"></div>
+  <button class="cart-open-btn" id="openCartBtn" onclick="openCart()">View Order</button>
+</div>
+
+<!-- Cart Modal -->
+<div class="modal-backdrop" id="cartModal" onclick="backdropClose(event)">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 id="modalTitle">Your WhatsApp Order</h3>
+      <button class="close-modal" onclick="closeCart()">×</button>
+    </div>
+    <div class="modal-body">
+      <div id="cartItemsList"></div>
+      <div class="customer-fields">
+        <div>
+          <label id="lblCustName">Your Name / Company (Optional)</label>
+          <input type="text" id="custName" placeholder="e.g. Al-Majd Contracting">
+        </div>
+        <div>
+          <label id="lblCustCity">Delivery Location (Optional)</label>
+          <input type="text" id="custCity" value="Dammam">
+        </div>
+        <div>
+          <label id="lblWaNum">Send Order To WhatsApp Number</label>
+          <select id="waTarget">
+            <option value="966544683932">+966 54 468 3932 (Sales 1)</option>
+            <option value="966569527207">+966 56 952 7207 (Sales 2)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-clear" id="btnClearCart" onclick="clearCart()">Clear</button>
+      <button class="btn btn-send-wa" id="btnSendCart" onclick="sendCartWhatsApp()">Send Order on WhatsApp</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =========================================================
+   EASY CATALOG EDITOR
+   To update a price or add an item, just edit the list below!
+   unit: "pcs" (default) or "days" (for rentals)
+   ========================================================= */
+const categories = [
+  { id: "all", en: "All Items", ar: "الكل" },
+  { id: "lubrication", en: "GROZ Lubrication", ar: "التشحيم والزيوت" },
+  { id: "measuring", en: "FMI Measuring", ar: "أدوات القياس FMI" },
+  { id: "workshop", en: "GROZ Workshop", ar: "عدد الورشة GROZ" },
+  { id: "enerpac", en: "ENERPAC", ar: "إنيرباك ENERPAC" }
+];
+
+const sections = [
+  {
+    cat: "lubrication",
+    titleEn: "PAGE 1 - YOUR ITEMS + GROZ LUBRICATION",
+    titleAr: "صفحة 1 - أصنافكم ومعدات التشحيم GROZ",
+    items: [
+      { id: 1,  en: "Cloth Roll 2 inch #800", ar: "رول قماش صنفرة 2 بوصة #800", price: "Price on WhatsApp", priceAr: "السعر عبر واتساب", isReq: true },
+      { id: 2,  en: "Grease Pump 10 Kg - GROZ", ar: "مضخة شحم 10 كجم - GROZ", price: "485 SAR" },
+      { id: 3,  en: "Grease Pump 20 Kg - GROZ", ar: "مضخة شحم 20 كجم - GROZ", price: "595 SAR" },
+      { id: 4,  en: "Oil Pump Rotary - GROZ", ar: "مضخة زيت دوارة - GROZ", price: "350 SAR" },
+      { id: 5,  en: "Grease Gun Lever - GROZ", ar: "مشحمة يدوية بذراع - GROZ", price: "85 SAR" },
+      { id: 6,  en: "Grease Gun Pistol - GROZ", ar: "مشحمة يدوية مسدس - GROZ", price: "95 SAR" },
+      { id: 7,  en: "Oil Can 500ml - GROZ", ar: "مزيتة زيت 500 مل - GROZ", price: "45 SAR" },
+      { id: 8,  en: "Grease Nipple Set", ar: "طقم حلمات تشحيم", price: "35 SAR / set" },
+      { id: 9,  en: "Hose Reel - GROZ", ar: "بكرة خرطوم - GROZ", price: "On Request", priceAr: "حسب الطلب", isReq: true },
+      { id: 10, en: "Barrel Pump - GROZ", ar: "مضخة برميل - GROZ", price: "420 SAR" }
+    ]
+  },
+  {
+    cat: "measuring",
+    titleEn: "PAGE 2 - FMI MEASURING",
+    titleAr: "صفحة 2 - أدوات القياس FMI",
+    items: [
+      { id: 11, en: "Spirit Level 12-80in", ar: "ميزان ماء 12-80 بوصة", price: "18 - 93 SAR" },
+      { id: 12, en: "Spirit Level Magnetic 9-80in", ar: "ميزان ماء مغناطيسي 9-80 بوصة", price: "15 - 107 SAR" },
+      { id: 13, en: "Digital Spirit Level 30-120cm", ar: "ميزان ماء رقمي 30-120 سم", price: "195 - 450 SAR" },
+      { id: 14, en: "Measuring Tape IKON 3-7.5m", ar: "متر قياس IKON 3-7.5 متر", price: "7.50 - 23 SAR" },
+      { id: 15, en: "Open Reel Fibre Tape 30-100m", ar: "شريط قياس فايبر مفتوح 30-100 متر", price: "50 - 132 SAR" },
+      { id: 16, en: "Steel Tape Closed 10-50m", ar: "شريط قياس حديد مغلق 10-50 متر", price: "33 - 98 SAR" },
+      { id: 17, en: "Dip Tape S.S. 10-50m", ar: "شريط قياس خزانات ستانلس 10-50 متر", price: "165 - 400 SAR" },
+      { id: 18, en: "Laser Distance Meter 40-100m", ar: "جهاز قياس المسافات بالليزر 40-100 متر", price: "300 - 560 SAR" },
+      { id: 19, en: "Vernier Caliper 6-12in", ar: "قدمة ذات ورنية (فيرنير) 6-12 بوصة", price: "115 - 285 SAR" },
+      { id: 20, en: "Digital Caliper 6-12in", ar: "قدمة قياس رقمية 6-12 بوصة", price: "220 - 450 SAR" },
+      { id: 21, en: "Digital Micrometer 0-50", ar: "ميكروميتر رقمي 0-50 مم", price: "450 - 645 SAR" },
+      { id: 22, en: "Dial Indicator 0-25mm", ar: "ساعة قياس (دايل إنديكيتور) 0-25 مم", price: "120 - 280 SAR" }
+    ]
+  },
+  {
+    cat: "workshop",
+    titleEn: "PAGE 3 - GROZ WORKSHOP TOOLS",
+    titleAr: "صفحة 3 - عدد الورشة GROZ",
+    items: [
+      { id: 23, en: "Hollow Punch Set 7/10/14/16 Pcs", ar: "طقم تخريم مجوف 7/10/14/16 قطعة", price: "95 - 830 SAR / set" },
+      { id: 24, en: "Tap Wrench T-Type / Ratchet", ar: "مفتاح قلاووظ حرف T / راتشيت", price: "17 - 53 SAR" },
+      { id: 25, en: "Wrecking Bar 12-40in", ar: "عتلة فك وخلع 12-40 بوصة", price: "16 - 55 SAR" },
+      { id: 26, en: "Brick Bolster 75/100mm", ar: "إزميل بناء عريض 75/100 مم", price: "38 / 42 SAR" },
+      { id: 27, en: "Letter Punch Set 27 Pcs", ar: "طقم دمغة حروف 27 قطعة", price: "39 - 320 SAR / set" },
+      { id: 28, en: "Number Punch Set 9 Pcs", ar: "طقم دمغة أرقام 9 قطع", price: "16 - 110 SAR / set" },
+      { id: 29, en: "Bench Vice Fixed 3-8in", ar: "ملزمة طاولة ثابتة 3-8 بوصة", price: "160 - 720 SAR" },
+      { id: 30, en: "Bench Vice Swivel 4-8in", ar: "ملزمة طاولة دوارة 4-8 بوصة", price: "260 - 890 SAR" },
+      { id: 31, en: "Sledge Hammer Fibre 2.5-16 lbs", ar: "مطرقة ثقيلة يد فايبر 2.5-16 رطل", price: "48 - 192 SAR" },
+      { id: 32, en: "Ball Pein Hammer 8-24 oz", ar: "مطرقة ميكانيكي رأس كروي 8-24 أونصة", price: "28 - 42 SAR" },
+      { id: 33, en: "Chisel Flat / Point 5-16in", ar: "إزميل مسطح / مدبب 5-16 بوصة", price: "5 - 35 SAR" },
+      { id: 34, en: "Centre Punch / Pin Punch", ar: "سنبك علام / سنبك دسر", price: "8 - 50 SAR" },
+      { id: 35, en: "Magnetic Base", ar: "قاعدة مغناطيسية لساعة القياس", price: "38 - 265 SAR" }
+    ]
+  },
+  {
+    cat: "workshop",
+    titleEn: "PAGE 4 - WORKSHOP CONTINUED",
+    titleAr: "صفحة 4 - تكملة عدد الورشة",
+    items: [
+      { id: 36, en: "MAUL ASSY 4.5 lbs 36in", ar: "مطرقة تكسير يد 36 بوصة (4.5 رطل)", price: "118.00 SAR" },
+      { id: 37, en: "Screwdriver Set VDE 7pc", ar: "طقم مفكات معزولة للكهرباء VDE 7 قطع", price: "95 SAR / set" },
+      { id: 38, en: "Screwdriver Set 6pc", ar: "طقم مفكات 6 قطع", price: "45 SAR / set" },
+      { id: 39, en: "Chisel With Guard 8-12in", ar: "إزميل بواقي يد 8-12 بوصة", price: "22 - 35 SAR" },
+      { id: 40, en: "Steel Chisel Set 6 Pcs", ar: "طقم أزاميل فولاذ 6 قطع", price: "48 SAR / set" },
+      { id: 41, en: "Automatic Centre Punch", ar: "سنبك علام أوتوماتيكي", price: "25 - 50 SAR" },
+      { id: 42, en: "Pin Punch Set 6 Pcs", ar: "طقم سنبك دسر 6 قطع", price: "48 SAR / set" },
+      { id: 43, en: "Steel Square 6-12in", ar: "زاوية قائمة حديد 6-12 بوصة", price: "38 - 75 SAR" },
+      { id: 44, en: "Surface Plate 250x250mm", ar: "بلاطة فحص مستوية 250×250 مم", price: "230.00 SAR" },
+      { id: 45, en: "Grommet Tool Set", ar: "طقم تركيب حلقات (جروميت)", price: "20 - 33 SAR" },
+      { id: 46, en: "Drum Wrench Opener", ar: "مفتاح فتح براميل", price: "36.00 SAR" },
+      { id: 47, en: "G-Clamp Ductile 2-12in", ar: "قامطة حرف G حديد صلب 2-12 بوصة", price: "25 - 120 SAR" },
+      { id: 48, en: "T Bar Cramp 36-84in", ar: "قامطة نجارة طويلة حرف T 36-84 بوصة", price: "110 - 160 SAR" }
+    ]
+  },
+  {
+    cat: "enerpac",
+    titleEn: "PAGE 5 - ENERPAC",
+    titleAr: "صفحة 5 - معدات إنيرباك ENERPAC",
+    items: [
+      { id: 49, en: "ENERPAC RSQ11000 Torque Wrench 1-1/2 SQR", ar: "مفتاح عزم هيدروليكي ENERPAC RSQ11000 مربع 1-1/2", price: "27,000 - 34,000 SAR - Price on Request", priceAr: "27,000 - 34,000 ريال - السعر عند الطلب", isReq: true },
+      { id: 50, en: "ENERPAC RSQ11000 Full Set + Pump + Hoses + Case", ar: "طقم ENERPAC RSQ11000 كامل + مضخة + خراطيم + حقيبة", price: "42,000 - 55,000 SAR" },
+      { id: 51, en: "ENERPAC RSQ11000 Rental per day", ar: "إيجار مفتاح عزم ENERPAC RSQ11000 باليوم", price: "700 - 1,500 SAR / day", unit: "days" }
+    ]
+  }
+];
+
+/* =========================================================
+   APP STATE & TRANSLATIONS
+   ========================================================= */
+let lang = "en";
+let activeCat = "all";
+let searchQuery = "";
+const quantities = {};
+let cart = {}; // { itemId: qty }
+
+const i18n = {
+  en: {
+    langBtn: "عربي",
+    searchPh: "Search tool, brand, or size (e.g. GROZ, Caliper, Pump)...",
+    hdrBrands: "COMPLETE PRICE LIST 2026 • GROZ | FMI | ENERPAC",
+    pcs: "pcs",
+    days: "days",
+    addCart: "+ Add to Order Cart",
+    inCart: "In Cart",
+    checkBtn: "Check Stock",
+    orderBtn: "Order Now",
+    showing: (n) => `Showing ${n} item${n === 1 ? "" : "s"}`,
+    noResults: "No matching tools found. Try another keyword or category.",
+    footer: "AAZT Dammam — Add items to your Order Cart to send one combined WhatsApp list, or check stock directly.",
+    cartSummary: (items, totalQty) => `${items} item${items > 1 ? "s" : ""} selected (${totalQty} total)`,
+    cartSub: "Tap to review & send on WhatsApp",
+    viewOrder: "View Order",
+    modalTitle: "Your WhatsApp Order",
+    custNameLbl: "Your Name / Company (Optional)",
+    custNamePh: "e.g. Al-Majd Contracting",
+    custCityLbl: "Delivery Location (Optional)",
+    waNumLbl: "Send Order To WhatsApp Number",
+    clearBtn: "Clear",
+    sendWaBtn: "Send Order on WhatsApp"
+  },
+  ar: {
+    langBtn: "English",
+    searchPh: "ابحث عن أداة أو ماركة أو مقاس (مثل: GROZ، ميزان، مضخة)...",
+    hdrBrands: "قائمة الأسعار الكاملة 2026 • GROZ | FMI | ENERPAC",
+    pcs: "قطعة",
+    days: "أيام",
+    addCart: "+ أضف إلى سلة الطلب",
+    inCart: "في السلة",
+    checkBtn: "فحص التوفر",
+    orderBtn: "اطلب الآن",
+    showing: (n) => `عرض ${n} منتج`,
+    noResults: "لا توجد منتجات مطابقة للبحث. جرّب كلمة أخرى أو قسماً آخر.",
+    footer: "مؤسسة أزت الدمام — أضف الأصناف إلى سلة الطلب لإرسال قائمة واحدة عبر واتساب، أو افحص التوفر مباشرة.",
+    cartSummary: (items, totalQty) => `تم اختيار ${items} صنف (إجمالي ${totalQty})`,
+    cartSub: "اضغط للمراجعة والإرسال عبر واتساب",
+    viewOrder: "عرض الطلب",
+    modalTitle: "طلبك عبر واتساب",
+    custNameLbl: "الاسم / اسم الشركة (اختياري)",
+    custNamePh: "مثال: شركة المجد للمقاولات",
+    custCityLbl: "موقع التوصيل (اختياري)",
+    waNumLbl: "إرسال الطلب إلى رقم واتساب",
+    clearBtn: "مسح",
+    sendWaBtn: "إرسال الطلب عبر واتساب"
+  }
+};
+
+// Flatten lookup map
+const itemMap = {};
+sections.forEach(s => s.items.forEach(it => {
+  itemMap[it.id] = it;
+  quantities[it.id] = 1;
+}));
+
+// Restore cart safely
+try {
+  const saved = localStorage.getItem("aazt_cart_v1");
+  if (saved) cart = JSON.parse(saved) || {};
+} catch (e) {}
+
+function saveCart() {
+  try { localStorage.setItem("aazt_cart_v1", JSON.stringify(cart)); } catch (e) {}
+}
+
+function escapeHtml(str) {
+  return String(str).replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "ar" : "en";
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  applyStaticText();
+  renderTabs();
+  renderCatalog();
+  updateCartUI();
+}
+
+function applyStaticText() {
+  const t = i18n[lang];
+  document.getElementById("langToggle").textContent = t.langBtn;
+  document.getElementById("searchInput").placeholder = t.searchPh;
+  document.getElementById("hdrBrands").textContent = t.hdrBrands;
+  document.getElementById("footerNote").textContent = t.footer;
+  document.getElementById("openCartBtn").textContent = t.viewOrder;
+  document.getElementById("modalTitle").textContent = t.modalTitle;
+  document.getElementById("lblCustName").textContent = t.custNameLbl;
+  document.getElementById("custName").placeholder = t.custNamePh;
+  document.getElementById("lblCustCity").textContent = t.custCityLbl;
+  document.getElementById("lblWaNum").textContent = t.waNumLbl;
+  document.getElementById("btnClearCart").textContent = t.clearBtn;
+  document.getElementById("btnSendCart").textContent = t.sendWaBtn;
+}
+
+function renderTabs() {
+  const el = document.getElementById("categoryTabs");
+  el.innerHTML = categories.map(c => `
+    <button class="tab ${activeCat === c.id ? "active" : ""}" onclick="setCategory('${c.id}')">
+      ${lang === "ar" ? c.ar : c.en}
+    </button>
+  `).join("");
+}
+
+function setCategory(catId) {
+  activeCat = catId;
+  renderTabs();
+  renderCatalog();
+}
+
+function clearSearch() {
+  searchQuery = "";
+  document.getElementById("searchInput").value = "";
+  document.getElementById("clearSearch").style.display = "none";
+  renderCatalog();
+}
+
+function renderCatalog() {
+  const t = i18n[lang];
+  const root = document.getElementById("catalogRoot");
+  const q = searchQuery.trim().toLowerCase();
+  let visibleCount = 0;
+  let html = "";
+
+  sections.forEach(sec => {
+    if (activeCat !== "all" && sec.cat !== activeCat) return;
+
+    const matched = sec.items.filter(it => {
+      if (!q) return true;
+      return it.en.toLowerCase().includes(q) ||
+             it.ar.toLowerCase().includes(q) ||
+             it.price.toLowerCase().includes(q);
+    });
+
+    if (matched.length === 0) return;
+    visibleCount += matched.length;
+
+    const mainTitle = lang === "ar" ? sec.titleAr : sec.titleEn;
+    const subTitle = lang === "ar" ? sec.titleEn : sec.titleAr;
+
+    html += `<div class="section-title"><span>${escapeHtml(mainTitle)}</span><span class="sec-sub">${escapeHtml(subTitle)}</span></div>`;
+    html += `<div class="grid">`;
+
+    matched.forEach(it => {
+      const qty = quantities[it.id] || 1;
+      const unitLabel = it.unit === "days" ? t.days : t.pcs;
+      const priceText = (lang === "ar" && it.priceAr) ? it.priceAr : it.price;
+      const inCartQty = cart[it.id] || 0;
+
+      const checkHref = buildSingleWaLink(it, qty, "check");
+      const orderHref = buildSingleWaLink(it, qty, "order");
+
+      html += `
+        <div class="card">
+          <div>
+            <div class="prod-en">${escapeHtml(it.en)}</div>
+            <div class="prod-ar">${escapeHtml(it.ar)}</div>
+            <span class="price ${it.isReq ? "request" : ""}">${escapeHtml(priceText)}</span>
+          </div>
+          <div>
+            <div class="qty-row">
+              <button type="button" onclick="changeQty(${it.id}, -1)">-</button>
+              <span class="qty-val" id="q-${it.id}">${qty}</span>
+              <button type="button" onclick="changeQty(${it.id}, 1)">+</button>
+              <span class="qty-unit">${unitLabel}</span>
+            </div>
+            <div class="actions">
+              <button type="button" class="btn btn-cart ${inCartQty ? "added" : ""}" onclick="addToCart(${it.id})">
+                ${inCartQty ? `${t.inCart} (${inCartQty}) ✓` : t.addCart}
+              </button>
+              <div class="btn-row">
+                <a class="btn btn-check" id="chk-${it.id}" href="${checkHref}" target="_blank">${t.checkBtn}</a>
+                <a class="btn btn-order" id="ord-${it.id}" href="${orderHref}" target="_blank">${t.orderBtn}</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    });
+
+    html += `</div>`;
+  });
+
+  if (visibleCount === 0) {
+    html = `<div class="empty-state">${t.noResults}</div>`;
+  }
+
+  document.getElementById("resultsBar").textContent = t.showing(visibleCount);
+  root.innerHTML = html;
+}
+
+function buildSingleWaLink(it, qty, type) {
+  const unitEn = it.unit === "days" ? "days" : "pcs";
+  const unitAr = it.unit === "days" ? "أيام" : "قطعة";
+  let msg = "";
+
+  if (lang === "ar") {
+    msg = type === "check"
+      ? `السلام عليكم، هل يتوفر (${it.ar} - ${it.en}) في مستودع الدمام؟ وكم الكمية المتوفرة؟ أحتاج ${qty} ${unitAr}.`
+      : `السلام عليكم، أرغب بطلب ${qty} ${unitAr} من (${it.ar} - ${it.en}) - يرجى تأكيد السعر والتوصيل في الدمام.`;
+  } else {
+    msg = type === "check"
+      ? `Salam, Is ${it.en} available in Dammam? How many in stock? I need ${qty} ${unitEn}.`
+      : `Salam, I want ${qty} ${unitEn} of ${it.en} - please confirm price & delivery in Dammam.`;
+  }
+  return `https://wa.me/966544683932?text=${encodeURIComponent(msg)}`;
+}
+
+function changeQty(id, delta) {
+  const next = Math.max(1, (quantities[id] || 1) + delta);
+  quantities[id] = next;
+  const qEl = document.getElementById(`q-${id}`);
+  if (qEl) qEl.textContent = next;
+
+  const it = itemMap[id];
+  const chk = document.getElementById(`chk-${id}`);
+  const ord = document.getElementById(`ord-${id}`);
+  if (chk) chk.href = buildSingleWaLink(it, next, "check");
+  if (ord) ord.href = buildSingleWaLink(it, next, "order");
+}
+
+function addToCart(id) {
+  const qtyToAdd = quantities[id] || 1;
+  cart[id] = (cart[id] || 0) + qtyToAdd;
+  saveCart();
+  updateCartUI();
+  renderCatalog();
+}
+
+function updateCartUI() {
+  const t = i18n[lang];
+  const ids = Object.keys(cart).filter(id => cart[id] > 0 && itemMap[id]);
+  const totalQty = ids.reduce((sum, id) => sum + cart[id], 0);
+  const bar = document.getElementById("cartBar");
+
+  if (ids.length === 0) {
+    bar.classList.remove("visible");
+  } else {
+    bar.classList.add("visible");
+    document.getElementById("cartSummary").innerHTML =
+      `${t.cartSummary(ids.length, totalQty)}<small>${t.cartSub}</small>`;
+  }
+  renderCartModalItems();
+}
+
+function renderCartModalItems() {
+  const list = document.getElementById("cartItemsList");
+  const ids = Object.keys(cart).filter(id => cart[id] > 0 && itemMap[id]);
+
+  if (ids.length === 0) {
+    list.innerHTML = `<p style="color:#666;text-align:center;">${lang === "ar" ? "السلة فارغة" : "Your cart is empty."}</p>`;
+    return;
+  }
+
+  list.innerHTML = ids.map(id => {
+    const it = itemMap[id];
+    const title = lang === "ar" ? it.ar : it.en;
+    return `
+      <div class="cart-item">
+        <div class="cart-item-info">
+          <div class="cart-item-title">${escapeHtml(title)}</div>
+          <div class="cart-item-price">${escapeHtml(it.price)}</div>
+        </div>
+        <div class="cart-item-ctrl">
+          <button type="button" onclick="editCartQty(${id}, -1)">-</button>
+          <strong>${cart[id]}</strong>
+          <button type="button" onclick="editCartQty(${id}, 1)">+</button>
+          <button type="button" class="cart-remove" onclick="removeCartItem(${id})">×</button>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+function editCartQty(id, delta) {
+  const next = (cart[id] || 0) + delta;
+  if (next <= 0) delete cart[id];
+  else cart[id] = next;
+  saveCart();
+  updateCartUI();
+  renderCatalog();
+}
+
+function removeCartItem(id) {
+  delete cart[id];
+  saveCart();
+  updateCartUI();
+  renderCatalog();
+}
+
+function clearCart() {
+  cart = {};
+  saveCart();
+  updateCartUI();
+  renderCatalog();
+  closeCart();
+}
+
+function openCart() {
+  renderCartModalItems();
+  document.getElementById("cartModal").classList.add("open");
+}
+function closeCart() {
+  document.getElementById("cartModal").classList.remove("open");
+}
+function backdropClose(e) {
+  if (e.target.id === "cartModal") closeCart();
+}
+
+function sendCartWhatsApp() {
+  const ids = Object.keys(cart).filter(id => cart[id] > 0 && itemMap[id]);
+  if (ids.length === 0) return;
+
+  const waNum = document.getElementById("waTarget").value;
+  const custName = document.getElementById("custName").value.trim();
+  const custCity = document.getElementById("custCity").value.trim();
+
+  let lines = [];
+  if (lang === "ar") {
+    lines.push("السلام عليكم AAZT الدمام، أرغب بطلب / التأكد من توفر الأصناف التالية:");
+    lines.push("");
+    ids.forEach((id, i) => {
+      const it = itemMap[id];
+      const u = it.unit === "days" ? "أيام" : "قطعة";
+      lines.push(`${i + 1}. ${it.en} (${it.ar}) — الكمية: ${cart[id]} ${u} [${it.price}]`);
+    });
+    lines.push("");
+    if (custName) lines.push(`الاسم / الشركة: ${custName}`);
+    if (custCity) lines.push(`الموقع: ${custCity}`);
+  } else {
+    lines.push("Salam AAZT Dammam, please confirm stock, final price & delivery for:");
+    lines.push("");
+    ids.forEach((id, i) => {
+      const it = itemMap[id];
+      const u = it.unit === "days" ? "days" : "pcs";
+      lines.push(`${i + 1}. ${it.en} — Qty: ${cart[id]} ${u} (${it.price})`);
+    });
+    lines.push("");
+    if (custName) lines.push(`Customer / Company: ${custName}`);
+    if (custCity) lines.push(`Location: ${custCity}`);
+  }
+
+  window.open(`https://wa.me/${waNum}?text=${encodeURIComponent(lines.join("\n"))}`, "_blank");
+}
+
+// Search listener
+document.getElementById("searchInput").addEventListener("input", function(e) {
+  searchQuery = e.target.value;
+  document.getElementById("clearSearch").style.display = searchQuery ? "block" : "none";
+  renderCatalog();
+});
+
+// Init
+applyStaticText();
+renderTabs();
+renderCatalog();
+updateCartUI();
+</script>
+</body>
+</html>
